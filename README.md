@@ -71,6 +71,13 @@ tuttoinfiore-tema/
   
   ### 2. Middleware de Telemetria & Proteção de Orçamento (Python + PHP)
   
+- ```
+  [Tráfego de Entrada] ➔ [Middleware PHP (Captura de Telemetria)] ➔ [Logs CSV Diários]
+                                                                          │
+                                                                          ▼
+  [Google Ads Exclusões] ◄── [Lista de IPs] ◄── [Script Python (Auditoria & Detecção de Bots)]
+  ```
+  
 - **Captura de Telemetria:** Interceptação de requisições com geração diária de logs CSV (log_***.csv).
   
 - **Dados Capturados:** Timestamp (Fuso Campo Grande GMT-4), Endereço IP, Origem do Tráfego (gclid, UTMs, Orgânico), URL Solicitada e User-Agent.
